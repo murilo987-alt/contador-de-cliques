@@ -1,0 +1,31 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial;
+    text-align: center;
+    margin-top: 150px;
+}
+
+.container {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+#numero {
+    font-size: 60px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+
